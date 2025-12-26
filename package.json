@@ -1,0 +1,30 @@
+{
+  "name": "vue2_demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "sudo vue-cli-service serve",
+    "build": "sudo vue-cli-service build"
+  },
+  "dependencies": {
+    "core-js": "^3.8.3",
+    "element-ui": "^2.15.14",
+    "vue": "^2.6.14",
+    "vue-router": "^3.5.1",
+    "vuex": "^3.6.2"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-router": "~5.0.0",
+    "@vue/cli-plugin-vuex": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "ant-design-vue": "^1.7.8",
+    "echarts": "^5.3.3",
+    "garfish": "^1.10.1",
+    "less": "^4.0.0",
+    "less-loader": "^8.0.0",
+    "mavon-editor": "^2.10.4",
+    "spiritfox-tools": "^1.0.36",
+    "vue-template-compiler": "^2.6.14"
+  }
+}

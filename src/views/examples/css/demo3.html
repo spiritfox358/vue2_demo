@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>蜂窝来袭，Are you ready ?</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, 50px);
+      grid-template-rows: repeat(auto-fit, minmax(80px, 80px));
+      /*width: auto;*/
+      justify-content: center;
+      grid-auto-rows: 80px;
+      margin-bottom: 30px;
+      width: 422px;
+      height: auto;
+    }
+
+    .container > * {
+      clip-path: polygon(50% 0, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+    }
+
+    .block {
+      position: relative;
+      height: 100px;
+      background-color: #fff2aa;
+      grid-column: 2 span;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="block"></div>
+  <div class="block"></div>
+  <div class="block"></div>
+  <div class="block"></div>
+  <div class="block"></div>
+  <div class="block"></div>
+  <div class="block"></div>
+</div>
+</body>
+</html>

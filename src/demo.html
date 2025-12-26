@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+<script>
+
+  let a = 12
+  let b=60
+  console.log(a/b*100)
+
+  function findParentMenus(menus, innermostMenuId) {
+    const result = [];
+
+    function traverse(node, path) {
+      if (node.id === innermostMenuId) {
+        result.push(...path);
+      } else if (node.children) {
+        path.push(node);
+        node.children.forEach(child => traverse(child, path));
+        path.pop();
+      }
+    }
+
+    menus.forEach(menu => traverse(menu, []));
+    return result;
+  }
+
+  const menus = [
+    {
+      id: 1,
+      label: "Menu 1",
+      children: [
+        {
+          id: 2,
+          label: "Menu 1.1",
+          children: [
+            {
+              id: 3,
+              label: "Menu 1.1.1",
+              children: []
+            }
+          ]
+        },
+        {
+          id: 4,
+          label: "Menu 1.2",
+          children: [
+            {
+              id: 5,
+              label: "Menu 1.2.1",
+              children: []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: 6,
+      label: "Menu 2",
+      children: [
+        {
+          id: 7,
+          label: "Menu 2.1",
+          children: []
+        }
+      ]
+    }
+  ];
+
+  const innermostMenuId = 5;
+
+  const parentMenus = findParentMenus(menus, innermostMenuId);
+
+  console.log(parentMenus);
+  // Output: [{ id: 1, label: "Menu 1", children: [...] }, { id: 4, label: "Menu 1.2", children: [...] }]
+
+
+</script>
+
+</body>
+</html>
